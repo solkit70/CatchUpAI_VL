@@ -1,8 +1,8 @@
-# Muse 기능 확인 — v2 (2026-10-25)
+# Muse 기능 확인 — v3 (2026-11-29)
 
 [English](muse-feature-check.en.md)
 
-> 이 Topic 에 필요한 기능이 Muse 에 있는지 확인한 표다. v1(2026-10-18)은 Meta 공식 자료만 봤고, v2(2026-10-25 · Roadmap v2.0 보강)는 그 뒤 직접 다뤄 본 결과와 새로 나온 공식 자료를 더했다. 행마다 **출처 종류**를 적는다 — **공식**(Meta · 파트너 공식 자료) · **직접**(박창수가 직접 다뤄 본 결과) · **2차**(보도 · 비공식 자료) · **미확인**(근거 없음). 화면 메뉴 이름은 도움말 표기를 따랐으며, 앱이 바뀌면 다를 수 있다.
+> 이 Topic 에 필요한 기능이 Muse 에 있는지 확인한 표다. v1(2026-10-18)은 Meta 공식 자료만 봤고, v2(2026-10-25 · Roadmap v2.0 보강)는 그 뒤 직접 다뤄 본 결과와 새로 나온 공식 자료를 더했다. v3(2026-11-29 · Live #38)은 박창수가 앱에서 발견한 Feed · Ideas · Goals 탭과 Chrome 확장을 더했다 — 세 탭은 공식 도움말에 설명이 없어 2차 자료로 적고 실습에서 직접 확인한다. 행마다 **출처 종류**를 적는다 — **공식**(Meta · 파트너 공식 자료) · **직접**(박창수가 직접 다뤄 본 결과) · **2차**(보도 · 비공식 자료) · **미확인**(근거 없음). 화면 메뉴 이름은 도움말 표기를 따랐으며, 앱이 바뀌면 다를 수 있다.
 
 ## 기능 표
 
@@ -17,6 +17,10 @@
 | **기억** | ✅ | 공식 · 10/25 | 중요한 것을 기억하고, 잊으라고 하면 「할 수 있는 만큼」 잊는다. 지운 내용에서 배운 정보를 기억할 수 있다 | 규칙을 기억시키는 시험(M3). 내부 자료는 처음부터 말하지 않는다 | [발표문](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) · [데이터 관리 도움말](https://www.meta.com/help/superintelligence/2225571704857152/) |
 | **기억 가져오기 (Import memory)** | ✅ | **직접(앱 화면) · 10/25** | Settings → Data controls 에 「Import memory」 항목이 있다. 도움말에는 없던 기능이다. 무엇을 어떻게 가져오는지는 열어 보지 않음 | M3 에서 열어 본다 (규칙 요약을 넣는 방법 후보) | 직접 확인 |
 | **Reset Muse (전체 삭제)** | ✅ | **직접(앱 화면) · 10/25** | Settings → Data controls → 「Reset Muse」. 채팅 기록 · 파일 · 진행 중 작업을 영구 삭제한다고 적혀 있다 | 되돌리는 마지막 수단. 누르지 않았다. 부분 삭제는 System Files · 「잊어줘」 | 직접 확인 |
+| **Feed (피드)** | ✅ | **직접(화면 · Muse 설명) · 11/29** · 2차 | 위쪽 입력창에 말로 방향을 주면 뉴스 · 일정 · 메일 알림 같은 항목이 쌓이는 개인 소식판. 「YOUR FEED PROMPT」 칸 + Edit, 항목마다 ♡ · Discuss · (아이디어 항목) Let's do it. Muse 설명: 웹 검색 · 연결 계정 · 기억 · 목표로 매번 새로 씀, 푸시 알림 · 끄기 스위치 · 주기 설정 없음. 공식 도움말에 설명 없음 | 아침 브리핑을 Feed 로 옮기는 실험 → [새 기능 실습](../../05-Daily-Use-Guide/guides/new-features-practice.md) 실습 2 | [SmartScope 화면 가이드](https://smartscope.blog/en/blog/meta-muse-screen-guide-features-main-chat-feed-2026/) · [note.com 리뷰](https://note.com/mbbs/n/na98a574f3331?hl=en) |
+| **Ideas (아이디어)** | ✅ | **직접 · 11/29** · 2차 | 지난 대화 · 연결 메일을 보고 「이런 걸 시켜 보세요」를 자동 추천. 화면: 메일 · 캘린더 · Dropbox 를 본 맞춤 제안 + 분야별 일반 제안. 「Let's do it」으로 실행, 약 2주 뒤 정리, 사용자가 길게 눌러 닫음(Muse 설명). 공식 설명 없음 | 무엇을 시킬지 모를 때의 출발점(시니어 수업 후보) | 같은 두 리뷰 |
+| **Goals (목표)** | ✅ | **직접(화면 · Muse 설명) · 11/29** · 2차 | Tracking(진행 중 목표) · Create a Goal(건강 · 관계 · 재정 · 커리어 · 관심사 · 생산성 · 기타). 앱을 닫아도 목표를 붙잡고 일한다고 함. 화면은 「Tracking」 목록(제목 · 한 줄 상태). Muse 설명: Muse 가 만들고 완료로 바꿈, 일시정지 없음, 하위 목표 한 단계, **목표 자체는 실행하지 않고 백그라운드 일은 예약 작업으로만**. 분류 7가지 · 「+」는 이 화면에서 못 봄. 공식 발표: 「장기 목표를 실행 계획으로 바꾼다」 | 여러 날 걸리는 일을 Muse 가 붙잡게 한다. **원본 할 일은 볼트 Task Board** | [발표문](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) · SmartScope · 미러 `Muse/20261129/` |
+| **Chrome 확장 「Muse from Meta」** | ✅ | **공식(웹 스토어 게시물) · 11/29** · 2차 · **직접(설치) · 11/29** | Chrome 옆 패널에서 Muse 와 대화, 아이콘 또는 Alt+Shift+C. 게시물: 양식 · 가격 비교 · 예약 · 환불 후속 · 승인 뒤 구매, 행동 전 승인 · 활동 기록. 11/21 갱신 v2.1.12. **내 브라우저 세션에서 일하는지는 보도가 엇갈림** — **11/29 직접 1차**: 옆 패널에서 「지금 페이지를 표로」 지시 → 「지금 보고 계신 페이지가 제 화면에는 안 보여요, URL 을 알려 달라」. 옆 패널 대화는 muse.ai 채팅에 그대로 이어짐. 시험 탭이 Claude in Chrome 탭 묶음 안이라 재시험 필요. 게시물 개인정보 항목에 웹 기록 · 웹사이트 내용 포함 | 공개 웹 조사 · 표 만들기부터. 내부 자료 · 결제 페이지에서는 쓰지 않는다 → 실습 3 | [Chrome 웹 스토어](https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd) · [TestingCatalog](https://www.testingcatalog.com/meta-brings-muse-ai-agent-to-chrome-with-new-extension/) · [Android Headlines](https://www.androidheadlines.com/2026/11/meta-muse-ai-chrome-extension.html) |
 | **앱을 닫아도 계속 일함** | ✅ | 공식 · 10/18 | 긴 작업은 앱을 닫은 뒤에도 계속하고, 바뀐 점이나 승인이 필요할 때 돌아온다 | 차에서 맡기고 내려서 결과 받기 · 긴 공개 리서치(#23) | [발표문](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) |
 | **웹 접근** | ✅ | 공식 · 10/18 | 자기 브라우저로 웹을 열고 양식을 채운다. 인터넷으로 나가는 것은 Sentinel 이 승인한다 | 공개 행사 리서치(#11 · #22) · 공개 레포 읽기(M3) | [발표문](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) |
 | **음성 입력** | ✅ | **직접 · 2026-10-22** (안드로이드) | 대부분 음성으로 지시해도 잘 됐다 | 차 안 음성 지시가 된다. 남은 확인은 **말한 그대로 파일로 남는가** (M2 실습 2) | 직접 사용 |
@@ -48,7 +52,9 @@
 | 6 | ~~앱의 실제 커넥터 목록~~ → **풀림 (10/25 직접)**: Google Drive · GitHub · Dropbox 있음. Box · Notion · Granola 는 「See all」을 안 펼쳐 미확인 | 완료 (Box 등은 M4 실습 1) |
 | 7 | GitHub · Dropbox 커넥터를 레포 하나 · 폴더 하나로 좁힐 수 있는지 | M4 실습 3 |
 | 8 | 학습 사용 끄기가 커넥터 데이터까지 막는지 | M4 실습 1 |
-| 9 | Windows 앱 출시와, 허용한 폴더만 보게 할 수 있는지 | M4 (나오면) |
+| 9 | ~~Windows 앱 출시~~ → **11/29 직접: 아직 없음**(muse.ai 「Get the Muse app」은 iOS · Android · Mac 만). 박창수의 「데스크톱 앱」은 Chrome 의 muse.ai 웹. 나오면 허용 폴더 제한 확인 | M4 (나오면) · [새 기능 실습](../../05-Daily-Use-Guide/guides/new-features-practice.md) 실습 1 |
+| 10 | ~~Feed · Ideas · Goals 의 실제 화면~~ → **11/29 화면 확인**. 남은 것: Feed 반응 반영 방식, Goals 알림, Heartbeat 가 점검하는 것 | 새 기능 실습 2 |
+| 11 | Chrome 확장이 내 브라우저 세션에서 일하는지, 데이터 범위 | 새 기능 실습 3 |
 
 v1 미확인 4개 가운데 **음성 입력은 직접 확인으로 풀렸고**, GitHub 은 「커넥터 발표 · 권한 미확인」으로 바뀌었다. 개별 다운로드와 전체 다운로드 형식은 그대로 M2 로 넘어간다.
 

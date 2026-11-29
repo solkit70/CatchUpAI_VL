@@ -86,8 +86,23 @@
       "coverage_state": "defined",
       "coverage_items": [
         "한 수강생이 Muse 와 2주 만에 책을 만든 이야기",
-        "CloudBro 오픈소스 인큐베이터 검증에 참여",
-        "Black Friday 에 뽑아 본 컴퓨터 견적"
+        "CloudBro 오픈소스 인큐베이터 검증에 참여"
+      ],
+      "directive_note": null
+    },
+    {
+      "id": "틈새 C: 새 컴퓨터 고르기 — AI 셋과 함께",
+      "sort_key": 906.0,
+      "is_numbered": false,
+      "title": "틈새 C: 새 컴퓨터 고르기 — AI 셋과 함께",
+      "time_raw": "시간이 남으면",
+      "time_minutes": null,
+      "is_remainder": false,
+      "coverage_state": "defined",
+      "coverage_items": [
+        "새 컴퓨터가 필요한 이유",
+        "AI 셋과 함께 조사한 과정",
+        "Black Friday 에 산 새 컴퓨터와 월요일 교체 점검"
       ],
       "directive_note": null
     },
@@ -119,6 +134,6 @@
   ],
   "conditional_sections": [],
   "parse_anomalies": [],
-  "parsed_at": "2026-11-28T14:43:55.697074+00:00",
-  "frontmatter_status": "ready — 주제 · 0~3부 · 틈새 A · B · 6부 커버리지 확정, 주간 영상 미편성(11/28). 남은 것은 방송 전 준비 점검표"
+  "parsed_at": "2026-11-29T08:35:46.714484+00:00",
+  "frontmatter_status": "ready — 주제 · 0~3부 · 틈새 A · B · 6부 커버리지 확정, 주간 영상 미편성(11/28). 남은 것은 방송 전 준비 점검표 · 11/28 Daily Roundup 반영(방송 준비 완료)"
 }

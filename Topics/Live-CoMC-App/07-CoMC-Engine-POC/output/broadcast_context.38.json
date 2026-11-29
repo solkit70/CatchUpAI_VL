@@ -1,38 +1,34 @@
 {
-  "current_part_id": "6",
+  "current_part_id": "틈새 B: 이번 주 소식 · 인사이트",
   "coverage_state": "defined",
   "coverage_items": [
-    "다음 방송부터 12월 — 올해를 제대로 마무리하고 내년 계획을 세우는 달",
-    "시청자께 드리는 12월 인사"
+    "한 수강생이 Muse 와 2주 만에 책을 만든 이야기",
+    "CloudBro 오픈소스 인큐베이터 검증에 참여"
   ],
   "evidence_pool": [
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "[확정] 이번 방송 커버리지 — 다음 방송부터 12월 — 올해를 제대로 마무리하고 내년 계획을 세우는 달"
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "[확정] 이번 방송 커버리지 — 한 수강생이 Muse 와 2주 만에 책을 만든 이야기"
     },
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "[확정] 이번 방송 커버리지 — 시청자께 드리는 12월 인사"
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "[확정] 이번 방송 커버리지 — CloudBro 오픈소스 인큐베이터 검증에 참여"
     },
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "[확정 항목 현재 상태] 다음 방송부터 12월 — 올해를 제대로 마무리하고 내년 계획을 세우는 달 — 확정 — 다음 방송 12/6(일) 한국 21:00"
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "[확정 항목 현재 상태] 한 수강생이 Muse 와 2주 만에 책을 만든 이야기 — 완료(11/25 수업에서 들음) — 한국어판 · 영어판 20권씩, 수강생 이름은 말하지 않는다"
     },
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "[확정 항목 현재 상태] 시청자께 드리는 12월 인사 — 확정"
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "[확정 항목 현재 상태] CloudBro 오픈소스 인큐베이터 검증에 참여 — 참여 완료(11/27) — 김성진 님과 「시애틀 기술검증단」으로, 4개 팀 발표를 듣고 소감을 말함"
     },
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "다음 방송은 12월입니다. 12월은 올해를 제대로 마무리하고 내년 계획을 세우는 달로 만들어 가겠습니다."
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "한 수강생이 AI 과외 두 번 뒤 혼자 Muse 와 2주 만에 책을 만들어, 한국어판과 영어판을 20권씩 찍어 오셨습니다."
     },
     {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "시청자분들도 12월 한 달 동안 한 해 마무리 잘 하시고, 내년 계획도 잘 세우시기 바랍니다."
-    },
-    {
-      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#6부: 마무리 — 다음 주 예고",
-      "quote": "오늘 실험의 결과와 이어지는 작업(캘린더 후속 · Muse 과정 영상)은 다음 방송에서 이어 갑니다."
+      "path": "AI/Roundup/2026-11-22 - Live38 Weekly Rundown.md#틈새 B: 이번 주 소식 · 인사이트 (시간이 남으면)",
+      "quote": "CloudBro 가 운영하는 오픈소스 인큐베이팅 프로그램 Ship to Production 의 2차 검증에, 11/24 모임에서 CloudBro 가 발표한 데 이어 이번엔 Builders Lounge 운영진이 검증단으로 들어갔습니다."
     }
   ],
   "status_map": {
@@ -74,10 +70,15 @@
       "coverage_state": "defined"
     },
     {
-      "id": "틈새 B: 이번 주 소식 · 인사이트",
-      "title": "틈새 B: 이번 주 소식 · 인사이트",
+      "id": "틈새 C: 새 컴퓨터 고르기 — AI 셋과 함께",
+      "title": "틈새 C: 새 컴퓨터 고르기 — AI 셋과 함께",
+      "coverage_state": "defined"
+    },
+    {
+      "id": "6",
+      "title": "마무리 — 다음 주 예고",
       "coverage_state": "defined"
     }
   ],
-  "assembled_at": "2026-11-28T14:40:05.185636+00:00"
+  "assembled_at": "2026-11-28T15:46:33.855181+00:00"
 }

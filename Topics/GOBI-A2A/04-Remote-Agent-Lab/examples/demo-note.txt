@@ -1,0 +1,4 @@
+GOBI-A2A 공개 데모 메모
+목표: 휴대폰에서 Windows PC의 AI에 파일 요약을 맡긴다.
+준비물: Gobi 모바일 앱과 Windows PC의 Claude Code.
+성공 기준: 답변의 세 줄이 원본 메모의 핵심과 일치한다.

@@ -9,6 +9,7 @@
 2. [작업별 프롬프트](guides/prompt-pack.md) — 요청 범위·근거·미확인 사항을 지정하는 문구를 참고한다.
 3. [일상 사용 규칙](guides/rules.md) — 자료 등급, 이름, 근거, 검토와 수동 편입 원칙을 확인한다.
 4. [일상 사용 관찰 기록](examples/one-week-log.md) — 사용·미사용 이유, 기기와 결과 회수 경로를 기록한다.
+5. [새 기능 실습](guides/new-features-practice.md) — 2026-11-29 추가. Feed · Ideas · Goals · Library 탭과 Chrome 확장이 무엇인지 확인하고 내 일에 맞춰 써 본다.
 
 ## 실습 결과와 현재 상태
 
