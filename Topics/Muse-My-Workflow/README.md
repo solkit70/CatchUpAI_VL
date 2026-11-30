@@ -5,7 +5,7 @@ author:
   - "Claude Code"
   - "Codex"
 created: "2026-11-07 22:30:00"
-status: "진행 중 — M1~M5 완료 · M6 교육 키트 리뷰 반영 · M7 예정"
+status: "진행 중 — M1~M6 완료 · M7 예정"
 tags:
   - muse-my-workflow
   - meta-muse
@@ -16,7 +16,7 @@ tags:
 
 [English](README.en.md)
 
-노트북이 옆에 없을 때 휴대폰의 Meta Muse 로 일하고, 그 결과를 집의 Obsidian 볼트(2nd Brain)에 끊김 없이 이어 붙이는 방법을 **직접 해 보며** 찾는 Topic 이다. 어떤 일을 Muse 에 맡길지 정하고, Muse 와 볼트 사이로 파일을 옮기고, Muse 가 VibeLearn AI 지시를 따르는지 시험했다. M4에서 연결 해법을 실험하고 M5에서 실제 업무 두 건과 6일 관찰을 바탕으로 일상 사용 가이드를 정리했다. M6 교육 키트는 리뷰를 반영했으며 실제 수업 적용을 앞두고 있다.
+노트북이 옆에 없을 때 휴대폰의 Meta Muse 로 일하고, 그 결과를 집의 Obsidian 볼트(2nd Brain)에 끊김 없이 이어 붙이는 방법을 **직접 해 보며** 찾는 Topic 이다. 어떤 일을 Muse 에 맡길지 정하고, Muse 와 볼트 사이로 파일을 옮기고, Muse 가 VibeLearn AI 지시를 따르는지 시험했다. M4에서 연결 해법을 실험하고 M5에서 실제 업무 두 건과 6일 관찰을 바탕으로 일상 사용 가이드를 정리했다. M6 교육 키트는 리뷰와 11/29 새 기능(Feed · Ideas · Goals · Library · Chrome 확장) 실습을 반영해 완료했고(11/29), 실제 수업 적용은 시니어 과외에서 이어서 관찰한다.
 
 > 노트북이 옆에 없을 때는 Muse 를 사용하고 나중에 집에 와서 작업한 내용을 컴퓨터로 옮기는 방법으로 내 로컬에 있는 나의 2nd Brain 에 작업 내용을 보관할 수 있다
 >
@@ -50,10 +50,10 @@ tags:
 | M3 | [VibeLearn AI on Muse](03-VibeLearn-on-Muse/README.md) | ✅ 완료 (10/25 ~ 11/5) |
 | M4 | [볼트 연결 해법 — 집과 밖을 끊김 없이](04-Vault-Connection/README.md) | ✅ 완료 (11/15; 실제 Vault 연결은 미실행, 승인된 공개 자료 사본 원칙으로 종료) |
 | M5 | 1주일 실제 사용과 사용 가이드 | ✅ 완료 (11/22; 6일 관찰과 원격 업무 흐름 분석) |
-| M6 | [다른 사람을 위한 교육 블록](06-Teaching-Kit/README.md) | 🔄 리뷰 반영 · 실제 수업 적용 전 |
+| M6 | [다른 사람을 위한 교육 블록](06-Teaching-Kit/README.md) | ✅ 11/29 완료 · 실제 수업 효과는 후속 관찰 |
 | M7 | Capstone — 과정 영상 (한 · 영) | ⏳ 11/22 ~ 11/29, M6와 병행 예정 |
 
-M6 교육 키트에 Claude 리뷰를 반영했다. M7 산출물 폴더는 아직 시작 전이다. 최신 일정과 완료 조건은 [로드맵](vl_roadmap/20261018_RoadMap_Muse-My-Workflow.md)의 모듈별 상세 계획과 진행 상황 표를 따른다.
+M6 교육 키트는 리뷰 반영과 11/29 새 기능 실습 · FAQ 보강 뒤 완료했다([새 기능 실습](05-Daily-Use-Guide/guides/new-features-practice.md)). M7 산출물 폴더는 아직 시작 전이다. 최신 일정과 완료 조건은 [로드맵](vl_roadmap/20261018_RoadMap_Muse-My-Workflow.md)의 모듈별 상세 계획과 진행 상황 표를 따른다.
 
 ```mermaid
 flowchart TB

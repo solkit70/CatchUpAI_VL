@@ -54,7 +54,7 @@
 
 ### Muse가 만든 파일을 찾을 수 없어요
 
-파일 이름·저장 위치·생성 완료 여부를 확인해 달라고 한다. Library에서 개별 파일을 내려받아 연다. Settings → Data controls → Download your agent data는 전체 ZIP을 받는 방법이다. [M2 회수 비교](../../02-Muse-to-Vault/guides/transfer-comparison.md#밖--집-muse-결과를-볼트-쪽으로)
+파일 이름·저장 위치·생성 완료 여부를 확인해 달라고 한다. Library에서 개별 파일을 내려받아 연다. 2026-11-29 웹 화면 기준 Library 는 「Spaces ▾」 메뉴로 Files(Spaces · Documents) · Media(Images · Videos · Podcasts) · System files 로 나뉜다 — 문서는 Documents, Muse 가 만든 화면 · 도구는 Spaces 에서 찾는다. [새 기능 실습](../../05-Daily-Use-Guide/guides/new-features-practice.md#실습-1--네-탭-둘러보기-10분) Settings → Data controls → Download your agent data는 전체 ZIP을 받는 방법이다. [M2 회수 비교](../../02-Muse-to-Vault/guides/transfer-comparison.md#밖--집-muse-결과를-볼트-쪽으로)
 
 ### Markdown 서식이나 링크가 달라졌어요
 
@@ -97,6 +97,28 @@
 ### GitHub에서 방금 고친 문서가 보이지 않아요
 
 로컬 수정이나 커밋만으로 원격 파일은 바뀌지 않는다. 올바른 브랜치에 push됐는지 원격 화면의 경로와 커밋으로 확인한다. [Topic의 놓쳤던 조건](../../README.md#틀렸던-판단과-아직-모르는-것)
+
+## 새 화면과 Chrome 확장 (2026-11-29 추가)
+
+### 「계속 챙겨 줘」라고 했는데 Muse가 먼저 알려 주지 않아요
+
+Goals 의 목표는 진행을 기록할 뿐 스스로 실행하지 않는다. 정해진 때 확인 · 알림이 필요하면 「매일 아침 ○○를 확인해서 알려 줘」처럼 **예약 작업**을 따로 요청한다. Muse 가 볼 수 없는 경로(카카오톡 · 직접 들은 말)는 예약 작업으로도 확인할 수 없으니 사람이 알려 준다. Feed 도 새 글이 올라와도 푸시 알림이 없다. 입문 수업에서도 Muse 가 직접 알림을 보내지 않아 일정 알림은 캘린더 앱으로 받기로 한 관찰이 있다(한 환경의 관찰). [새 기능 실습 2 결과](../../05-Daily-Use-Guide/guides/new-features-practice.md#실습-2-결과-1129-live-38--claude-가-박창수-chrome-에서-진행)
+
+### Chrome 확장에서 「지금 보는 페이지」를 Muse가 못 읽어요
+
+옆 패널 입력창 위의 **「Let Muse control this tab」을 먼저 누른다.** 누르기 전에는 Muse 가 탭을 보지 못하고, 그 상태에서 「왼쪽 페이지」라고 하면 다른 자료로 추측해 답할 수 있다. 누르면 「debugging this browser」 알림과 「Muse」 탭 묶음이 생긴다. 답에 그 페이지에만 있는 내용(제목 · 첫 항목)이 있는지 확인하고, 일이 끝나면 Cancel 로 끝낸다. 은행 · 내부 자료 탭에서는 쓰지 않는다. [새 기능 실습 3 결과](../../05-Daily-Use-Guide/guides/new-features-practice.md#실습-3-결과-1129-live-38--박창수가-옆-패널에서-지시-claude-가-결과-확인)
+
+### Muse가 작업 규칙을 매번 지키게 하려면?
+
+규칙을 한 번 분명히 말하고(예: 「결과는 Dropbox 의 ○○ 폴더 아래 날짜별 폴더에 저장해」), 채팅 오른쪽 패널 **Identity → MEMORY** 에 그 규칙이 항목으로 들어갔는지 확인한다. MEMORY 는 Muse 가 대화를 시작할 때마다 읽는 파일이라(화면 안내문, 2026-11-30 확인) 집 AI 의 규칙 파일과 같은 역할을 한다. 집의 Claude · Codex 규칙 파일(AGENTS.md · CLAUDE.md)에도 같은 규칙을 넣어 두면 밖과 집이 같은 약속으로 일한다. 틀린 기억은 MEMORY 에서 직접 고치거나 「잊어 줘」라고 한다. [새 기능 실습](../../05-Daily-Use-Guide/guides/new-features-practice.md)
+
+### Feed에 원하지 않는 소식이 나와요
+
+Feed 위 「YOUR FEED PROMPT」의 Edit 에서 넣을 것 · 뺄 것을 말로 고친다. 저장하면 다음 글부터 적용된다. 끄는 스위치와 주기 설정은 없다(Muse 설명, 11/29).
+
+### Ideas 카드가 쌓이거나 사라져요
+
+Ideas 카드는 약 2주가 지나거나 이미 끝난 일이면 정리된다. 직접 치우려면 카드를 길게 눌러 닫는다 — Muse 는 닫지 못한다(Muse 설명, 11/29). 추천을 그대로 실행하기 전에 내 일인지 먼저 판단한다.
 
 ## 복구와 다음 단계
 

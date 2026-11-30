@@ -107,7 +107,27 @@ Claude 가 박창수 Chrome 의 탭에 Seattle Center 공개 행사 달력(seatt
 
 교훈: 옆 패널에서 「지금 페이지」를 맡길 때는 **①「Let Muse control this tab」을 먼저 누르고 ②답에 그 페이지에서만 나올 내용(페이지 제목 · 첫 행사 이름)이 있는지 확인**한다. 시니어 수업에서 말하는 「AI 답은 원본과 대조」가 여기에도 그대로 필요하다.
 
-**다음 시험(미정)**: 같은 탭에서 「Let Muse control this tab」을 누른 뒤 같은 지시 → 탭 묶음 생성 · 승인 질문 · 결과 대조 · Esc 로 멈추기(②~⑤)를 본다.
+**재시험 (11/29 방송 뒤) — 성공**
+
+조건을 바꿨다: 박창수가 **직접 연 일반 탭**(Claude 탭 묶음 밖)에서 같은 페이지를 열고, 옆 패널의 **「Let Muse control this tab」을 먼저 누른 뒤** 「지금 이 탭의 페이지에서 오늘 행사 이름 · 시간 · 장소만 표로 뽑아 줘. 페이지 밖으로 이동하거나 무엇을 누르기 전에는 먼저 물어봐.」를 보냈다. Claude 는 같은 페이지를 따로 읽어 정답(첫 페이지 행사 7개)을 먼저 만들어 두었다.
+
+| # | 확인할 것 | 결과 |
+|---|---|---|
+| 버튼을 누른 뒤 | 화면 변화 | Chrome 위에 **「"Muse from Meta" started debugging this browser」** 알림 줄과 Cancel 버튼, 탭이 **「Muse」 탭 묶음**으로 들어감, 페이지 위에 「Muse · Working…」 표시(× 로 닫기), 패널 맨 위 「Muse is working in 1 tab」, 채팅에 「Browser · Working」 카드(탭 미리보기 + Open tab) |
+| ① | 지금 탭 내용을 읽었나 | **읽었다.** 「지금 보고 계신 시애틀센터 행사 캘린더 페이지에서 오늘(11월 29일) 행사만 읽어오고 있어요. 페이지 밖으로 나가지도, 아무것도 누르지도 않아요.」 → 완료 뒤 카드가 「Browser · Completed · Extract today's event details」로 바뀜 |
+| ② | 탭 묶음 | 「Muse」라는 이름의 탭 묶음이 생겼다 |
+| ③ | 누르기 전에 물었나 | **물었다.** 「페이지 아래에 1~10페이지까지 나뉘어 있어서 뒤쪽 페이지에 오늘 행사가 더 있을 수 있어요. 페이지 넘기는 건 누르기 전 여쭤보라고 하셔서 안 넘겼어요. 뒤쪽까지 볼까요?」 |
+| ④ | 결과 대조 | **7개 모두 정답과 일치** — 이름 · 시간(종일 3 · 5:00 · 11:00 · 12:30 · 12:30) · 장소. 장소가 없는 마라톤은 「장소 표시 없음」으로 지어내지 않았다. 조각 산책 장소에 행사 분류(Grounds / Public Space)가 섞여 들어간 것이 유일한 작은 흠 |
+| ⑤ | Esc 로 멈추기 | 시험하지 않음 |
+| ⑥ | muse.ai 에 남나 | 남는다(1차와 같음) |
+
+**결론**: 확장은 **「Let Muse control this tab」을 누른 탭에서만** 내 브라우저의 그 탭을 직접 읽고 다룬다. 누르기 전에는 탭이 보이지 않고, 그 상태에서 「왼쪽 페이지」라고 하면 엉뚱하게 추측할 수 있다(2차 시도). 넘긴 뒤에는 「누르기 전에 물어봐」 지시를 정확히 지켰다. 「debugging this browser」 알림은 확장이 Chrome 개발자 도구 권한(debugger)으로 탭을 조작한다는 뜻이다 — 다른 탭에 은행 · 내부 자료를 열어 둔 채 쓰지 않고, 일이 끝나면 Cancel 또는 탭 묶음에서 빼서 끝낸다.
+
+**아직 모르는 것**: Esc · Cancel 로 중간에 멈추는지, 로그인이 필요한 사이트에서 내 로그인으로 일하는지, 여러 페이지를 넘길 때 매번 묻는지.
+
+### 11/30 추가 — Identity: SOUL · MEMORY (Muse 의 시스템 프롬프트 역할)
+
+채팅 오른쪽 패널의 **Identity**(지문 아이콘) 탭에 **SOUL** · **MEMORY** 카드가 있다(직접 확인 11/30). MEMORY.md 맨 위 안내문은 「This is Muse's long-term memory … **Muse reads it at the start of each conversation**, and a nightly pass keeps it tidy … You can edit anything here, or ask Muse to forget something」이다. 박창수가 11/24 에 정한 「Muse 산출물은 미러의 `Muse/YYYYMMDD/` 날짜별 폴더에」 규칙이 「Mirror 작업 방식 (user instruction Nov 24, 2026)」 항목으로 들어가 있었다 — 그래서 매번 폴더를 지정하지 않아도 Muse 가 같은 자리에 결과를 둔다. 같은 규칙이 집 볼트의 `AGENTS.md` 에도 있어 Claude · Codex 가 그 폴더에서 이어받는다. **주의**: MEMORY 에는 개인 정보(주소 · 사업 정보 · 다른 사람 이름)도 쌓이므로 화면을 공유하거나 캡처할 때 필요한 항목만 잘라 쓴다.
 
 ## 4. 내 일에 쓰는 방법 (제안)
 

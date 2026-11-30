@@ -23,10 +23,10 @@ In Lab 1, I checked the official documentation and Muse screens. In Lab 2, I ran
 2. [Options map](guides/solution-map.en.md) — 8 candidates, limits and costs, scope of the next test.
 3. [Mirror policy draft](guides/mirror-policy.en.md) — include · exclude rules and approval boundaries.
 4. [Scenario comparison table](guides/seamless-scenarios.en.md) — evidence from D · E · C · A, unverified scope, next tests, and screens to capture.
-5. [Synthetic test folder](examples/trial-vault/) — 3 synthetic Markdown files marked public.
+5. [Synthetic test materials in English](examples/trial-vault-en/) — three public sample files. The scripts use the [original fixture](examples/trial-vault/) for reproducible test results.
 6. [Preview script](scripts/build_mirror.py) — by default it only reports; a real copy needs an explicit `--apply`.
 7. [Example config](scripts/mirror_config.example.yaml) — a YAML-compatible config in JSON syntax that targets only the synthetic test folder.
-8. [Synthetic preview report](examples/mirror-report-sample.md) — 1 public file as a candidate to include; 4 personal · internal · unclassified · non-Markdown files excluded.
+8. [Synthetic preview report](examples/mirror-report-sample.en.md) — one public file is an inclusion candidate, and four personal, internal, unclassified, or non-Markdown files are excluded.
 9. [Draft task-type route table](guides/task-route-table.en.md) — evidenced workflows, pending approval boundaries, and stop/rollback rules.
 10. [M4 WorkLog](../vl_worklog/20261108_M4_Muse-My-Workflow.md) — observations from Labs 1 · 2 and the next points to check.
 
